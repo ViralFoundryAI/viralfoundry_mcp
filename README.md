@@ -76,4 +76,4 @@ Sign-up, paying, picking a plan, connecting your networks and account settings h
 - Privacy: https://viralfoundry.ai/privacy/
 - Terms: https://viralfoundry.ai/terms/
 
-This repository holds the listing for the hosted server; the server itself is not open source.
+This repository holds MCP instructions for using Viral Foundry which, in itself, is not open-source.
