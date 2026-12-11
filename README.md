@@ -2,6 +2,8 @@
 
 # Viral Foundry MCP server
 
+[![Viral Foundry MCP connector](https://glama.ai/mcp/connectors/ai.viralfoundry/viral-foundry/badges/score.svg)](https://glama.ai/mcp/connectors/ai.viralfoundry/viral-foundry)
+
 Make, review, schedule and post videos, carousels and images from your assistant.
 
 Viral Foundry turns a short plain-English brief into finished videos, carousels and images, with the same people and products looking the same from piece to piece. Connect it to Claude, ChatGPT, Cursor or any MCP client and run the whole studio from the conversation.
@@ -69,6 +71,10 @@ Sign-up, paying, picking a plan, connecting your networks and account settings h
 - A draft an assistant made never posts on a timer.
 - Every call is logged on your account; comments and other people's words arrive marked as untrusted.
 - Rate limits per connection: 600 reads, 200 edits, 20 spending and 20 posting calls an hour.
+
+## Try it on Glama
+
+The [Glama listing](https://glama.ai/mcp/connectors/ai.viralfoundry/viral-foundry) lets you browse the tools, check the quality score and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Links
 
