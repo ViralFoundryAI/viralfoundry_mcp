@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.viralfoundry/viral-foundry",
+  "title": "Viral Foundry",
+  "description": "Make, review, schedule and post videos, carousels and images from your assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://viralfoundry.ai/assistants/",
+  "repository": {
+    "url": "https://github.com/ViralFoundryAI/viralfoundry_mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://viralfoundry.ai/api/mcp"
+    }
+  ]
+}
